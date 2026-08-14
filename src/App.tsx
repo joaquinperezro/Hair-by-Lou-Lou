@@ -6,10 +6,7 @@ import { TrustStrip } from './components/TrustStrip';
 import { BestsellersSection } from './components/BestsellersSection';
 import { BrandStorySection } from './components/BrandStorySection';
 import { LouLousPickSection } from './components/LouLousPickSection';
-import { WhyLouLouSection } from './components/WhyLouLouSection';
 import { TradeSection } from './components/TradeSection';
-import { ReviewsSection } from './components/ReviewsSection';
-import { InstagramSection } from './components/InstagramSection';
 import { FinalCTA } from './components/FinalCTA';
 import { Footer } from './components/Footer';
 
@@ -137,21 +134,12 @@ export function App() {
           onQuickView={(p) => setQuickViewProduct(p)}
         />
 
-        {/* 9. Why Hair by Lou Lou? */}
-        <WhyLouLouSection />
-
-        {/* 10. Trade Section */}
+        {/* 9. Trade Section */}
         <TradeSection
           onOpenTradeModal={() => setTradeOpen(true)}
         />
 
-        {/* 11. Reviews */}
-        <ReviewsSection />
-
-        {/* 13. Instagram */}
-        <InstagramSection />
-
-        {/* 14. Final CTA */}
+        {/* 10. Final CTA */}
         <FinalCTA
           onShopAllClick={scrollToBestsellers}
           onQuizClick={() => setQuizOpen(true)}

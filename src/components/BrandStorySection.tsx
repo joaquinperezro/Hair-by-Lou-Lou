@@ -28,11 +28,11 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({ onQuizClic
   return (
     <section id="about-section" className="py-16 lg:py-20 bg-[#F6F0E9] border-b border-[#E9D9CF]/60">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-stretch">
           
-          {/* LEFT: Clean, dominant photograph of the salon (~58% desktop width, matching text height) */}
-          <div className="lg:col-span-7 flex flex-col">
-            <div className="rounded-xl lg:rounded-2xl overflow-hidden bg-[#E9D9CF]/30 w-full h-full min-h-[380px] sm:min-h-[460px] lg:min-h-0 relative shadow-sm">
+          {/* LEFT: Clean, dominant photograph of the salon (~58% desktop width, exactly matching top-to-bottom of text) */}
+          <div className="lg:col-span-7 relative w-full">
+            <div className="rounded-xl lg:rounded-2xl overflow-hidden bg-[#E9D9CF]/30 w-full aspect-[4/3] sm:aspect-[16/11] lg:aspect-auto lg:absolute lg:inset-0 shadow-sm">
               <img
                 src={salonImage}
                 alt="Hair by Lou Lou Salon interior"
@@ -42,7 +42,7 @@ export const BrandStorySection: React.FC<BrandStorySectionProps> = ({ onQuizClic
           </div>
 
           {/* RIGHT: Personal Editorial Story */}
-          <div className="lg:col-span-5 flex flex-col space-y-6 lg:space-y-7 py-2">
+          <div className="lg:col-span-5 flex flex-col space-y-6 lg:space-y-7 py-0">
             
             {/* Header Block */}
             <div className="space-y-4">
