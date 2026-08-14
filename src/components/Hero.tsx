@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import defaultProductImg from './0e8011e1-2c96-4240-ae06-0815a9c2358b.png';
-import defaultBeautyImg from './64c95f11-0455-4ff1-bd37-0c248ee799ec.png';
+import defaultProductImg from './hero-product.png';
+import defaultBeautyImg from './hero-model.png';
 
 interface HeroProps {
   onShopClick: () => void;

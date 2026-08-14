@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
-import salonImage from './salon_image.png';
+import salonImage from './salon-interior.png';
 
 interface BrandStorySectionProps {
   onQuizClick: () => void;

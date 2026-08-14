@@ -1,4 +1,10 @@
 import { Product, CategoryItem, Article, Review } from '../types';
+import velvetMaskImg from '../components/nourishing-mask.jpg';
+import silkShampooImg from '../components/hydrating-shampoo.jpg';
+import botanicalElixirImg from '../components/botanical-elixir.jpg';
+import thermalMistImg from '../components/thermal-protect-mist.jpg';
+import reconstructiveTreatmentImg from '../components/reconstructive-treatment.webp';
+import restorativeConditionerImg from '../components/restorative-conditioner.webp';
 
 export const PRODUCTS: Product[] = [
   {
@@ -10,7 +16,7 @@ export const PRODUCTS: Product[] = [
     originalPrice: 72,
     rating: 4.9,
     reviewsCount: 128,
-    imageUrl: '/src/components/images (2).jpg',
+    imageUrl: velvetMaskImg,
     description: 'A deeply restorative conditioning treatment formulated with cold-pressed botanical oils and hydrolyzed silk protein to rebuild dry, porous strands.',
     benefits: [
       'Restores elasticity and deep moisture',
@@ -32,7 +38,7 @@ export const PRODUCTS: Product[] = [
     price: 48,
     rating: 4.8,
     reviewsCount: 94,
-    imageUrl: '/src/components/images (3).jpg',
+    imageUrl: silkShampooImg,
     description: 'A gentle, rich-lathering shampoo infused with chamomile extract and vitamin E that cleanses hair while preserving natural lipid moisture.',
     benefits: [
       'Gently purifies without stripping color',
@@ -53,7 +59,7 @@ export const PRODUCTS: Product[] = [
     price: 78,
     rating: 5.0,
     reviewsCount: 86,
-    imageUrl: '/src/components/images (1).jpg',
+    imageUrl: botanicalElixirImg,
     description: 'A multi-correctional serum blending rosemary, jojoba, and bakuchiol to soothe scalp inflammation, stimulate root vigor, and smooth split ends.',
     benefits: [
       'Soothes dryness and calms irritated scalp',
@@ -75,7 +81,7 @@ export const PRODUCTS: Product[] = [
     price: 52,
     rating: 4.7,
     reviewsCount: 62,
-    imageUrl: '/src/components/images.jpg',
+    imageUrl: thermalMistImg,
     description: 'An ultra-fine weightless veil that shields hair fibers against thermal damage up to 230°C while taming humidity-induced frizz all day long.',
     benefits: [
       'Invisible, non-sticky heat protection',
@@ -96,7 +102,7 @@ export const PRODUCTS: Product[] = [
     price: 88,
     rating: 5.0,
     reviewsCount: 142,
-    imageUrl: '/src/components/HeadMuk_20in1.webp',
+    imageUrl: reconstructiveTreatmentImg,
     description: 'Lou Lou’s holy grail formula used at the shampoo bowl. Combines biomimetic keratin with cold-pressed abyssinian seed oil to bond fractured cuticle layers.',
     benefits: [
       'Seals broken hair bonds instantly',
@@ -119,7 +125,7 @@ export const PRODUCTS: Product[] = [
     price: 50,
     rating: 4.9,
     reviewsCount: 79,
-    imageUrl: '/src/components/295b2939-0bdc-49f5-b8c4-57fc5874b68a.webp',
+    imageUrl: restorativeConditionerImg,
     description: 'A luxurious daily conditioner that instantly detangles, seals hydration, and enhances natural movement without leaving heavy residue.',
     benefits: [
       'Instant slip and effortless detangling',
@@ -140,7 +146,7 @@ export const PRODUCTS: Product[] = [
     price: 44,
     rating: 4.8,
     reviewsCount: 51,
-    imageUrl: '/src/components/images (1).jpg',
+    imageUrl: botanicalElixirImg,
     description: 'A micro-fine mineral powder that provides instant lived-in crown volume, grit, and scalp freshness without white residue.',
     benefits: [
       'Instant crown lift and airy texture',
@@ -161,7 +167,7 @@ export const PRODUCTS: Product[] = [
     price: 56,
     rating: 4.9,
     reviewsCount: 68,
-    imageUrl: '/src/components/images (3).jpg',
+    imageUrl: silkShampooImg,
     description: 'A refreshing pre-shampoo scrub with fine sea salt crystals and peppermint oil that gently dissolves product buildup and dead skin cells.',
     benefits: [
       'Deeply cleanses clogged scalp pores',
