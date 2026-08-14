@@ -45,16 +45,26 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
 
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 p-6 sm:p-10 max-h-[85vh] overflow-y-auto">
           
-          {/* Left Column Image Placeholder */}
+          {/* Left Column Image */}
           <div className="md:col-span-5">
-            <ImagePlaceholder
-              label={product.name}
-              category={product.category}
-              aspectRatio="portrait"
-              variant="rose"
-              iconType="bottle"
-              className="w-full h-full min-h-[350px] rounded-2xl overflow-hidden"
-            />
+            <div className="w-full h-full min-h-[350px] aspect-[4/5] bg-[#E9D9CF]/30 rounded-2xl overflow-hidden p-6 flex items-center justify-center">
+              {product.imageUrl ? (
+                <img
+                  src={product.imageUrl}
+                  alt={product.name}
+                  className="w-full h-full object-contain mix-blend-multiply drop-shadow-md"
+                />
+              ) : (
+                <ImagePlaceholder
+                  label={product.name}
+                  category={product.category}
+                  aspectRatio="portrait"
+                  variant="rose"
+                  iconType="bottle"
+                  className="w-full h-full min-h-[350px] rounded-2xl overflow-hidden"
+                />
+              )}
+            </div>
           </div>
 
           {/* Right Column Product Specs */}

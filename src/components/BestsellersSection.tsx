@@ -117,18 +117,26 @@ export const BestsellersSection: React.FC<BestsellersSectionProps> = ({
                 >
                   {/* Product Image Frame */}
                   <div 
-                    className="relative overflow-hidden mb-6 cursor-pointer rounded-[24px] bg-[#E9D9CF]/30 w-full aspect-[4/5] flex items-center justify-center p-8 group-hover:bg-[#E9D9CF]/40 transition-colors"
+                    className="relative overflow-hidden mb-6 cursor-pointer rounded-[24px] bg-[#E9D9CF]/30 w-full aspect-[4/5] flex items-center justify-center p-6 group-hover:bg-[#E9D9CF]/40 transition-colors"
                     onClick={() => onQuickView(product)}
                   >
-                    <div className="w-full h-full border border-[#9C8173]/20 rounded-[20px] flex items-center justify-center flex-col gap-4 text-[#2D2421]/30 transition-transform duration-500 group-hover:scale-105">
-                      <svg className="w-20 h-20 opacity-40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1">
-                        <rect x="8" y="7" width="8" height="14" rx="2" />
-                        <path d="M10 7V4h4v3" />
-                        <path d="M9 2h6" />
-                        <line x1="8" y1="12" x2="16" y2="12" strokeDasharray="2 2" />
-                      </svg>
-                      <span className="font-serif italic text-xl opacity-40 text-center px-4 leading-tight">{product.name}</span>
-                    </div>
+                    {product.imageUrl ? (
+                      <img
+                        src={product.imageUrl}
+                        alt={product.name}
+                        className="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500 drop-shadow-md"
+                      />
+                    ) : (
+                      <div className="w-full h-full border border-[#9C8173]/20 rounded-[20px] flex items-center justify-center flex-col gap-4 text-[#2D2421]/30 transition-transform duration-500 group-hover:scale-105">
+                        <svg className="w-20 h-20 opacity-40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1">
+                          <rect x="8" y="7" width="8" height="14" rx="2" />
+                          <path d="M10 7V4h4v3" />
+                          <path d="M9 2h6" />
+                          <line x1="8" y1="12" x2="16" y2="12" strokeDasharray="2 2" />
+                        </svg>
+                        <span className="font-serif italic text-xl opacity-40 text-center px-4 leading-tight">{product.name}</span>
+                      </div>
+                    )}
 
                     {/* Badge */}
                     {product.badge && (

@@ -121,14 +121,24 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   key={item.product.id}
                   className="flex items-start gap-4 pb-6 border-b border-[#E9D9CF] group"
                 >
-                  {/* Thumbnail Placeholder */}
-                  <div className="w-20 h-24 bg-[#E9D9CF]/40 border border-[#9C8173]/30 flex flex-col items-center justify-center p-2 text-center shrink-0 rounded-xl">
-                    <span className="text-[9px] uppercase font-semibold text-[#B98772] tracking-wider mb-1">
-                      {item.product.category}
-                    </span>
-                    <span className="font-serif italic text-xs text-[#2D2421] line-clamp-2">
-                      {item.product.name}
-                    </span>
+                  {/* Thumbnail */}
+                  <div className="w-20 h-24 bg-[#E9D9CF]/40 border border-[#9C8173]/30 flex flex-col items-center justify-center p-1.5 text-center shrink-0 rounded-xl overflow-hidden">
+                    {item.product.imageUrl ? (
+                      <img
+                        src={item.product.imageUrl}
+                        alt={item.product.name}
+                        className="w-full h-full object-contain mix-blend-multiply"
+                      />
+                    ) : (
+                      <>
+                        <span className="text-[9px] uppercase font-semibold text-[#B98772] tracking-wider mb-1">
+                          {item.product.category}
+                        </span>
+                        <span className="font-serif italic text-xs text-[#2D2421] line-clamp-2">
+                          {item.product.name}
+                        </span>
+                      </>
+                    )}
                   </div>
 
                   {/* Info */}

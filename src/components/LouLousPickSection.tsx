@@ -38,18 +38,28 @@ export const LouLousPickSection: React.FC<LouLousPickSectionProps> = ({
           
           {/* Left Product Image Frame */}
           <div className="lg:col-span-5 relative">
-            <div className="relative shadow-md cursor-pointer rounded-2xl overflow-hidden" onClick={() => onQuickView(pickProduct)}>
-              <ImagePlaceholder
-                label={pickProduct.name}
-                category="SIGNATURE SALON FORMULA"
-                aspectRatio="portrait"
-                variant="rose"
-                iconType="bottle"
-                className="min-h-[400px]"
-              />
-              <span className="absolute top-4 left-4 bg-[#3A2B27] text-[#F6F0E9] text-[10px] font-semibold tracking-widest uppercase px-3 py-1 z-10 shadow-sm">
-                {pickProduct.badge}
-              </span>
+            <div className="relative shadow-md cursor-pointer rounded-2xl overflow-hidden aspect-[4/5] bg-[#E9D9CF]/40 p-6 flex items-center justify-center" onClick={() => onQuickView(pickProduct)}>
+              {pickProduct.imageUrl ? (
+                <img
+                  src={pickProduct.imageUrl}
+                  alt={pickProduct.name}
+                  className="w-full h-full object-contain mix-blend-multiply hover:scale-105 transition-transform duration-500 drop-shadow-lg"
+                />
+              ) : (
+                <ImagePlaceholder
+                  label={pickProduct.name}
+                  category="SIGNATURE SALON FORMULA"
+                  aspectRatio="portrait"
+                  variant="rose"
+                  iconType="bottle"
+                  className="min-h-[400px]"
+                />
+              )}
+              {pickProduct.badge && (
+                <span className="absolute top-4 left-4 bg-[#3A2B27] text-[#F6F0E9] text-[10px] font-semibold tracking-widest uppercase px-3 py-1 z-10 shadow-sm rounded-full">
+                  {pickProduct.badge}
+                </span>
+              )}
             </div>
           </div>
 

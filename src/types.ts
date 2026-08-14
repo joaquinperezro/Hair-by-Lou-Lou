@@ -17,6 +17,7 @@ export interface Product {
   louLouNote?: string;
   imageAspect?: string;
   badge?: string;
+  imageUrl?: string;
 }
 
 export interface CartItem {
